@@ -9,14 +9,14 @@
 
 ## DESCRIÇÃO TEXTUAL
 
-#SAB (sistema de atendimento de uma biblioteca)
+## SAB (sistema de atendimento de uma biblioteca)
 
 O sistema se inicia quando o cliente se aproxima do balcão com o livro desejado para o empréstimo.
 O cliente faz um cadastro para realizar o empréstimo.
 O atendente da baixa no estoque de livros da biblioteca.
 Após determinado tempo o livro é devolvido para o estoque.
 
-###Personas
+### Personas
 
 -cliente
 -atendente
