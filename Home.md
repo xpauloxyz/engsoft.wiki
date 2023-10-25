@@ -7,21 +7,23 @@
 
 Unochapeco 04/10/2023
 
-## Descrição de requisitos 1*1
+## Descrição de requisitos 1,1
 
 ### artefatos basicos;
-1,2. Visão geral:
+ ###Visão geral:
 
 > O projeto se baseia em um sistema de atendimento a bibliotecas comuns, que faça simples empréstimos de livros.
 
-1,3. Clientes:
+ ###Clientes:
 >  leitores freneticos.
 >  pesquisadores.
 >  estudantes.
 >  escritores.
 
-1,4. funções:
+ ###funções:
 >  o sistema deve ser usado para realizar empréstimos e devoluções de livros ou arquivos de bibliotecas.
+
+## 1.2 Plataforma de desenvolvimento
 
 
 
