@@ -15,13 +15,13 @@ Unochapeco 04/10/2023
 > O projeto se baseia em um sistema de atendimento a bibliotecas comuns, que faça simples empréstimos de livros.
 
 1,3. Clientes:
-> * leitores freneticos.
-> * pesquisadores.
-> * estudantes.
-> * escritores.
+>  leitores freneticos.
+>  pesquisadores.
+>  estudantes.
+>  escritores.
 
 1,4. funções:
-> * o sistema deve ser usado para realizar empréstimos e devoluções.
+>  o sistema deve ser usado para realizar empréstimos e devoluções de livros ou arquivos de bibliotecas.
 
 
 
